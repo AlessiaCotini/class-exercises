@@ -38,7 +38,7 @@ public class Rettangolo {
       System.out.println("Dettagli primo :"+ dettagliPrimo);
         System.out.println("Dettagli secondo :"+ dettagliSecondo);
         System.out.println("Area totale :"+areaTotale);
-        System.out.println("Perimetro toale :" + perimetroTotale);
+        System.out.println("Perimetro totale :" + perimetroTotale);
 
     }
 
